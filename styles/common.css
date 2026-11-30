@@ -434,3 +434,11 @@ footer {
 	max-inline-size: 50ch;
 }
 
+.landing {
+	background-color: #ffffff;
+	background-image: repeating-linear-gradient(
+		to bottom,
+		transparent 0 calc(var(--space) - var(--rule-thin)),
+		#ececec 0 var(--space)
+	);
+}
