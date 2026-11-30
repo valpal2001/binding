@@ -21,6 +21,8 @@
 	--size-3: calc(var(--size-2) * var(--ratio));
 	--size-4: calc(var(--size-3) * var(--ratio));
 	--size-5: calc(var(--size-4) * var(--ratio));
+	--size-title: calc((var(--size-5) + var(--size-5) * var(--ratio)) / 2);
+
 	/* Leading */
 	--leading: 1.6;
 	--leading-display: 1;
@@ -122,13 +124,14 @@ header {
 	border-block-end: var(--rule-thick) solid var(--ink);
 	padding-block-end: var(--space);
 
-	h1 {
+		h1 {
 		font-size: var(--size-4);
-		letter-spacing: -0.01em;
+		letter-spacing: -0.02em;
+		line-height: 0.9;
 		margin-block: var(--space-half) var(--space);
 
 		@media (min-width: 48rem) {
-			font-size: var(--size-5);
+			font-size: var(--size-title);
 		}
 	}
 }
