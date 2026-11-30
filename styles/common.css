@@ -250,6 +250,15 @@ dd[lang="zh-Hant"] {
 
 /*  Sections  */
 
+section > .barcode {
+	font-family: var(--barcode);
+	font-size: var(--size-3);
+	line-height: var(--leading-display);
+	margin-block: calc(var(--space-half) * -1) var(--space);
+	overflow: hidden;
+	white-space: nowrap;
+}
+
 section,
 footer {
 	margin-block-start: var(--space-double);

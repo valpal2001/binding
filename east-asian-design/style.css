@@ -20,11 +20,15 @@ body{
 	text-transform: uppercase;
 	text-wrap: balance;
 }
-section > .barcode {
-	font-family: var(--barcode);
-	font-size: var(--size-3);
-	line-height: var(--leading-display);
-	margin-block: calc(var(--space-half) * -1) var(--space);
-	overflow: hidden;
-	white-space: nowrap;
+
+
+.bibliography {
+	border-block-start: var(--rule-thick) dashed var(--ink);
+	margin-block-start: var(--space-triple);
+	padding-block-start: var(--space-double);
+
+	h2 {
+		border-block-start: none;
+		padding-block-start: 0;
+	}
 }
