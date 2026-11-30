@@ -648,10 +648,17 @@ footer {
 	);
 }
 
+/* png & svg*/
+
 .chop {
 	block-size: var(--space-double);
 	display: inline-block;
 	margin-inline-end: var(--space-half);
 	rotate: var(--tilt);
+	vertical-align: middle;
+}
+
+.arrow {
+	inline-size: var(--size-1);
 	vertical-align: middle;
 }
