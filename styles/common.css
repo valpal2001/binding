@@ -123,29 +123,44 @@ h3 {
 header {
 	border-block-end: var(--rule-thick) solid var(--ink);
 	padding-block-end: var(--space);
+}
 
-		h1 {
-		font-size: var(--size-4);
-		letter-spacing: -0.02em;
-		line-height: 0.9;
-		margin-block: var(--space-half) var(--space);
+header h1,
+.landing h1 {
+	font-size: var(--size-4);
+	hyphens: auto;
+	letter-spacing: -0.02em;
+	line-height: 0.9;
+	margin-block: var(--space-half) var(--space);
 
-		@media (min-width: 48rem) {
-			font-size: var(--size-title);
-		}
+	@media (min-width: 48rem) {
+		font-size: var(--size-title);
 	}
 }
 
-
-/* Conference line and author */
-header p {
-	font-size: var(--size-small);
-	text-transform: uppercase;
-	letter-spacing: var(--tracking);
+.landing h1 {
+	line-height: 1.1;
+	max-inline-size: 12ch;
 }
 
-header > p {
+
+header hgroup p {
+	font-size: var(--size-base);
+	margin-block-start: var(--space-half);
+}
+
+.byline {
+	font-size: var(--size-small);
 	font-weight: 700;
+	letter-spacing: var(--tracking);
+	text-transform: uppercase;
+}
+
+.conference {
+	color: var(--ink-soft);
+	font-size: var(--size-small);
+	letter-spacing: var(--tracking);
+	text-transform: uppercase;
 }
 
 html {

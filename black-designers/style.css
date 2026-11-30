@@ -17,14 +17,6 @@ h1 {
 	}
 }
 
-header {
-	hgroup p {
-		font-size: var(--size-base);
-		letter-spacing: normal;
-		text-transform: none;
-	}
-}
-
 .label {
 	margin-block: var(--space-double);
 }
