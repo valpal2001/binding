@@ -443,13 +443,15 @@ footer {
 	font-size: var(--size-1);
 	font-weight: 700;
 	margin-block-start: var(--space-double);
-	margin-inline: auto;
-	max-inline-size: var(--measure);
 	padding-block-start: var(--space-half);
 	text-transform: uppercase;
 
 	a:hover {
 		color: var(--stamp);
+	}
+
+	@media (min-width: 48rem) {
+		grid-column: 1 / -1;
 	}
 }
 
