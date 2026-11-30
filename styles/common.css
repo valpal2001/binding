@@ -153,38 +153,62 @@ h2 {
 	scroll-margin-block-start: var(--space-triple);
 }
 
-.table-of-contents {
-	align-items: center;
-	background-color: var(--kraft);
-	border-block-start: var(--rule-thick) solid var(--ink);
-	display: flex;
-	font-size: var(--size-small);
-	font-weight: 700;
-	gap: var(--space);
-	letter-spacing: var(--tracking);
-	padding-block: var(--space-half);
-	position: sticky;
-	inset-block-end: 0;
-	text-transform: uppercase;
+.toc-toggle {
+	background-color: transparent;
+	border: none;
+	cursor: pointer;
+	padding: 0;
+	position: fixed;
+	inset-block-end: var(--space);
+	inset-inline-start: var(--space);
 
 	.chop {
-		flex: none;
+		display: block;
 		inline-size: var(--space-double);
 		rotate: var(--tilt);
 	}
+}
+
+/* Section nav (phones): a small card that pops up above the chop */
+.table-of-contents {
+	background-color: var(--kraft);
+	border: var(--rule-thick) solid var(--ink);
+	color: var(--ink);
+	font-size: var(--size-small);
+	font-weight: 700;
+	inline-size: 14rem;
+	letter-spacing: var(--tracking);
+	margin: 0;
+	max-block-size: 60vh;
+	max-inline-size: 80vw;
+	overflow-y: auto;
+	padding: 0 var(--space);
+	position: fixed;
+	inset-block: auto calc(var(--space) * 4);
+	inset-inline: var(--space) auto;
+	text-transform: uppercase;
+
+	&:popover-open {
+		display: block;
+	}
+
+	> .chop {
+		display: none;
+	}
 
 	ol {
-		display: flex;
-		gap: var(--space);
 		list-style: none;
 		margin: 0;
-		min-inline-size: 0;
-		overflow-x: auto;
 		padding: 0;
-		white-space: nowrap;
+	}
+
+	li + li {
+		border-block-start: var(--rule-thin) solid var(--ink);
 	}
 
 	a {
+		display: block;
+		padding-block: var(--space-half);
 		text-decoration: none;
 
 		&:hover {
@@ -196,6 +220,54 @@ h2 {
 			outline-offset: var(--space-half);
 		}
 	}
+}
+
+@media (min-width: 48rem) {
+	.note main {
+		column-gap: var(--space-double);
+		display: grid;
+		grid-template-columns: 10rem minmax(0, 1fr);
+
+		> * {
+			grid-column: 2;
+		}
+	}
+
+	.toc-toggle {
+		display: none;
+	}
+
+	.note .table-of-contents {
+		align-items: start;
+		align-self: start;
+		background-color: transparent;
+		block-size: auto;
+		border: none;
+		display: flex;
+		flex-direction: column;
+		gap: var(--space);
+		grid-column: 1;
+		grid-row: 1;
+		inline-size: auto;
+		max-block-size: none;
+		max-inline-size: none;
+		overflow-y: visible;
+		padding: 0;
+		position: sticky;
+		inset-block: var(--space-triple) auto;
+		inset-inline: auto;
+
+		> .chop {
+			display: block;
+			inline-size: var(--space-triple);
+			rotate: var(--tilt);
+		}
+
+		li + li {
+			border-block-start: none;
+		}
+	}
+
 }
 
 @media (min-width: 48rem) {
