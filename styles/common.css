@@ -362,11 +362,6 @@ h2 {
 		}
 	}
 }
-
-.note-count {
-	text-align: end;
-}
-
 /*  the shipping label  */
 
 .label {
@@ -659,6 +654,6 @@ footer {
 }
 
 .arrow {
-	inline-size: var(--size-1);
+	inline-size: 3em; /*sized in line with the text of the top nav*/
 	vertical-align: middle;
 }
