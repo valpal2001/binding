@@ -1,5 +1,5 @@
 :root {
-	--kraft: #d6b588;
+	background-color: var(--kraft);
 }
 
 section {
@@ -13,16 +13,20 @@ section {
 		rotate: var(--tilt);
 	}
 }
+body{
+	border: var(--space) solid var(--kraft);
+	min-block-size: 100vh;
+}
 
 .pull-quote {
 	border-block: var(--rule-thick) solid var(--ink);
 	color: var(--ink);
 	font-family: var(--display);
 	font-size: var(--size-2);
-	font-weight: 500;
+	font-weight: 700;
 	line-height: var(--leading-display);
 	margin-block: var(--space-double);
 	padding-block: var(--space);
-	text-transform: setence-case;
 	text-wrap: balance;
+	font-style:italic;
 }
