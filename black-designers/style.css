@@ -4,7 +4,10 @@
 	--paper: #2a2826;	/* label box: one step lighter than the page */
 	--ink-soft: #a29d94;
 	--stamp: #e0503f;
-	--ghost: #45423e;	/* the "missing" grey */
+	--ghost: #45423e;
+	--highlight: #fff200;	/* highlighter yellow for callouts, finally giving the designers the callout they deserve */
+	--highlight-ink: var(--kraft);
+
 /* spacing */
 	--leading: 1.75;
 }
