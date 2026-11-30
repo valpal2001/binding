@@ -358,7 +358,11 @@ h2 {
 	position: relative;
 	background-color: var(--paper);
 	border: var(--rule-thick) solid var(--ink);
+	max-inline-size: 26rem;
+	margin-block: var(--space-double);
+	margin-inline: auto;
 	padding-inline: var(--space);
+	padding-block: var(--space);
 
 	/* description term and details of the label*/
 	dt {
@@ -406,6 +410,7 @@ dd[lang="zh-Hant"] {
 		border-block-start: var(--rule-thick) solid var(--ink);
 		margin-inline: calc(var(--space) * -1);
 		padding: var(--space-half) var(--space);
+		margin-block-end: calc(var(--space) * -1);
 	}
 /*the red stamp*/
 	.stamp {
