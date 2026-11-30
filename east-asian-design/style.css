@@ -19,8 +19,7 @@ body{
 	rotate: calc(var(--tilt) / 2);
 	text-transform: uppercase;
 	text-wrap: balance;
-}
-
+	
 header h1 {
 	hyphens: auto;
 }
