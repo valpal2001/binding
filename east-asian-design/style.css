@@ -2,31 +2,29 @@
 	background-color: var(--kraft);
 }
 
-section {
-	h2 {
-		display: inline-block;
-		color: var(--stamp);
-		border: var(--rule-thick) solid var(--stamp);
-		line-height: var(--leading);
-		padding-block: 0;
-		padding-inline: var(--space-half);
-		rotate: var(--tilt);
-	}
-}
 body{
 	border: var(--space) solid var(--kraft);
 	min-block-size: 100vh;
 }
 
 .pull-quote {
-	border-block: var(--rule-thick) solid var(--ink);
-	color: var(--ink);
+	border: var(--rule-thick) solid var(--stamp);
+	color: var(--stamp);
 	font-family: var(--display);
 	font-size: var(--size-2);
 	font-weight: 700;
 	line-height: var(--leading-display);
 	margin-block: var(--space-double);
-	padding-block: var(--space);
+	padding: var(--space);
+	rotate: calc(var(--tilt) / 2);
+	text-transform: uppercase;
 	text-wrap: balance;
-	font-style:italic;
+}
+section > .barcode {
+	font-family: var(--barcode);
+	font-size: var(--size-3);
+	line-height: var(--leading-display);
+	margin-block: calc(var(--space-half) * -1) var(--space);
+	overflow: hidden;
+	white-space: nowrap;
 }
