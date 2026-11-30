@@ -140,7 +140,6 @@ header h1,
 
 .landing h1 {
 	line-height: 1.1;
-	max-inline-size: 12ch;
 }
 
 
@@ -181,9 +180,10 @@ h2 {
 	inset-inline-start: var(--space);
 
 	.chop {
-		display: block;
-		inline-size: var(--space-double);
+		display: inline-block;
+		margin-inline-end: var(--space-half);
 		rotate: var(--tilt);
+		vertical-align: middle;
 	}
 }
 
@@ -636,7 +636,7 @@ footer {
 .intro {
 	font-size: var(--size-base);
 	margin-block-end: var(--space-triple);
-	max-inline-size: 50ch;
+	max-inline-size: 70ch;
 }
 
 .landing {
