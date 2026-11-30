@@ -13,3 +13,16 @@ section {
 		rotate: var(--tilt);
 	}
 }
+
+.pull-quote {
+	border-block: var(--rule-thick) solid var(--ink);
+	color: var(--ink);
+	font-family: var(--display);
+	font-size: var(--size-2);
+	font-weight: 500;
+	line-height: var(--leading-display);
+	margin-block: var(--space-double);
+	padding-block: var(--space);
+	text-transform: setence-case;
+	text-wrap: balance;
+}
