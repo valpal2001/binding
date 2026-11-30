@@ -21,6 +21,9 @@ body{
 	text-wrap: balance;
 }
 
+header h1 {
+	hyphens: auto;
+}
 
 .bibliography {
 	border-block-start: var(--rule-thick) dashed var(--ink);
