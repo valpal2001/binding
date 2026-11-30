@@ -5,8 +5,6 @@
 	--paper: #f7f3ea;
 	--stamp: #c8372d;
 	--ink-soft: #5c5b58;
-	--highlight: var(--paper);
-	--highlight-ink: var(--ink);
 
 	/* Typefaces */
 	--display: 'Archivo Narrow', sans-serif;
@@ -39,7 +37,6 @@
 	--rule-thick: 3px;
 	--tilt: -3deg;
 	--measure: 66ch;
-	--label-width: 18rem;
 }
 
 
@@ -72,32 +69,7 @@ article {
 	p + p {
 		margin-block-start: var(--space);
 	}
-
-	@media (min-width: 70rem) {
-		display: grid;
-		gap: 0 var(--space-double);
-		grid-template-columns: minmax(0, var(--measure)) var(--label-width);
-		max-inline-size: calc(var(--measure) + var(--space-double) + var(--label-width));
-
-		> * {
-			grid-column: 1;
-		}
-
-		> header {
-			grid-column: 1 / -1;
-		}
-
-		> .label {
-			align-self: start;
-			grid-column: 2;
-			grid-row: 2 / span 3;
-			margin-block-start: var(--space-double);
-			position: sticky;
-			inset-block-start: var(--space-triple);
-		}
-	}
 }
-
 
 /* Footnote markers*/
 p a {
@@ -110,13 +82,6 @@ p a {
 	}
 }
 
-cite {
-	background-color: var(--highlight);
-	color: var(--highlight-ink);
-	font-style: italic;
-	font-weight: 700;
-	padding-inline: calc(var(--space-half) / 2);
-}
 
 
 /* Headings */
@@ -298,7 +263,7 @@ dd[lang="zh-Hant"] {
 /*  Sections  */
 
 section > .barcode {
-		font-family: var(--barcode);
+	font-family: var(--barcode);
 	font-size: var(--size-3);
 	line-height: var(--leading-display);
 	margin-block: calc(var(--space-half) * -1) var(--space);
@@ -399,9 +364,6 @@ footer {
 
 	a:hover {
 		color: var(--stamp);
-	}
-	@media (min-width: 70rem) {
-		max-inline-size: calc(var(--measure) + var(--space-double) + var(--label-width));
 	}
 }
 
