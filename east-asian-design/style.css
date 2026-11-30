@@ -2,11 +2,6 @@
 	background-color: var(--kraft);
 }
 
-body{
-	border: var(--space) solid var(--kraft);
-	min-block-size: 100vh;
-}
-
 .pull-quote {
 	border: var(--rule-thick) solid var(--stamp);
 	color: var(--stamp);

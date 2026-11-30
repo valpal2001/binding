@@ -57,7 +57,7 @@ body {
 	}
 }
 
-main {
+.note main {
 	margin-block-start: var(--space-triple);
 }
 
@@ -199,7 +199,7 @@ h2 {
 }
 
 @media (min-width: 48rem) {
-	main {
+	.note main {
 		column-gap: var(--space-double);
 		display: grid;
 		grid-template-columns: 10rem minmax(0, 1fr);
@@ -209,7 +209,7 @@ h2 {
 		}
 	}
 
-	.table-of-contents {
+	.note .table-of-contents {
 		align-items: start;
 		align-self: start;
 		background-color: transparent;
@@ -218,6 +218,7 @@ h2 {
 		grid-column: 1;
 		grid-row: 1;
 		inset-block-start: var(--space-triple);
+		inset-block-end: auto;
 
 		.chop {
 			inline-size: var(--space-triple);
@@ -558,7 +559,4 @@ footer {
 	margin-inline-end: var(--space-half);
 	rotate: var(--tilt);
 	vertical-align: middle;
-}
-}
-
 }
