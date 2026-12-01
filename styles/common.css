@@ -584,6 +584,13 @@ footer h2 {
 	}
 }
 
+address {
+		border-block-start: var(--rule-thin) solid var(--ink);
+		margin-block-start: var(--space);
+		padding-block-start: var(--space-half);
+	}
+
+	
 /*each font in colophone looks like its own*/
 
 .font-display {
