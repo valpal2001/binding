@@ -381,11 +381,6 @@ h2 {
 			outline-offset: var(--space-half);
 		}
 	}
-
-	.arrow {
-	inline-size: 3rem;
-	vertical-align: middle;
-}
 }
 
 
@@ -724,6 +719,12 @@ footer {
 		#ececec 0 var(--space)
 	);
 }
+
+.landing main > .arrow {
+	display: inline;
+	margin-block-start: var(--space-half);
+}
+
 
 /* png & svg*/
 .masthead {
