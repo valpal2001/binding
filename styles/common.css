@@ -524,6 +524,41 @@ footer h2 {
 	text-wrap: balance;
 }
 
+.enclosure {
+	background-color: var(--paper);
+	border: var(--rule-thin) solid var(--ink);
+	margin-block-start: var(--space-double);
+	padding: var(--space);
+
+	h2 {
+		border-block-start: none;
+		font-size: var(--size-1);
+		padding-block-start: 0;
+	}
+
+	li {
+		border-block-start: var(--rule-thin) solid var(--ink);
+		font-size: var(--size-small);
+		font-weight: 700;
+		letter-spacing: var(--tracking);
+		padding-block: var(--space-half);
+		text-transform: uppercase;
+	}
+
+	a {
+		text-decoration: underline;
+
+		&:hover {
+			color: var(--stamp);
+		}
+	}
+
+	.update {
+		font-size: var(--size-small);
+		margin-block-start: var(--space);
+	}
+}
+
 /* Bibliography: the item list */
 
 .bibliography {
