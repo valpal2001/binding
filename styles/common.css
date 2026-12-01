@@ -15,7 +15,8 @@
 	/* Type scale: each step is a perfect fourth (4 : 3) from the last */
 	--ratio: calc(4 / 3);
 	--size-small: calc(1rem / var(--ratio));
-	--size-base: 0.9375rem; /* is about 15px, thought it would be better to do a hyper specific rem number instead of an absolute num */
+	--size-base: 1rem;
+	--size-text: 0.9375rem;
 	--size-1: calc(var(--size-base) * var(--ratio));
 	--size-2: calc(var(--size-1) * var(--ratio));
 	--size-3: calc(var(--size-2) * var(--ratio));
@@ -32,6 +33,8 @@
 	--space-half: calc(var(--space) / 2);
 	--space-double: calc(var(--space) * 2);
 	--space-triple: calc(var(--space) * 3);
+	--bar: calc(var(--space-double) + var(--space) + var(--rule-thick)); /* Height of the top bar: arrow + padding + rule */
+
 
 	/* Details */
 	--tracking: 0.1em;
@@ -49,7 +52,7 @@ body {
 	background-color: var(--kraft);
 	color: var(--ink);
 	font-family: var(--text);
-	font-size: var(--size-base);
+	font-size: var(--size-text);
 	line-height: var(--leading);
 	padding-block: var(--space);
 	padding-inline: var(--space);
@@ -327,6 +330,7 @@ h2 {
 }
 .topbar {
 	align-items: center;
+	min-block-size: var(--bar);
 	background-color: var(--kraft);
 	border-block-end: var(--rule-thick) solid var(--ink);
 	display: flex;
@@ -338,6 +342,7 @@ h2 {
 	line-height: var(--leading-display);
 	padding-block: var(--space-half);
 	text-transform: uppercase;
+
 
 
 	@media (min-width: 48rem) {
@@ -738,7 +743,8 @@ footer {
 }
 
 .arrow {
-	inline-size: 3em; /*sized in line with the text of the top nav*/
+	block-size: var(--space-double);
+
 	vertical-align: middle;
 }
 
