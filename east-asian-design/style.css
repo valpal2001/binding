@@ -6,7 +6,7 @@
 	border: var(--rule-thick) solid var(--stamp);
 	color: var(--stamp);
 	font-family: var(--display);
-	font-size: var(--size-2);
+	font-size: var(--size-1);
 	font-weight: 700;
 	line-height: var(--leading-display);
 	margin-block: var(--space-double);

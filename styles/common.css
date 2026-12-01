@@ -375,10 +375,9 @@ h2 {
 	}
 
 	.arrow {
-		block-size: 1em;
-		inline-size: auto;
-		vertical-align: middle;
-	}
+	inline-size: 3rem;
+	vertical-align: middle;
+}
 }
 
 
