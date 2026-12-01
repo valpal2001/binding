@@ -1,5 +1,5 @@
 :root {
-	/* Color */
+	/* Colors */
 	--kraft: #cdb48c;
 	--ink: #1a1a1a;
 	--paper: #f7f3ea;
@@ -15,7 +15,7 @@
 	/* Type scale: each step is a perfect fourth (4 : 3) from the last */
 	--ratio: calc(4 / 3);
 	--size-small: calc(1rem / var(--ratio));
-	--size-base: 1rem;
+	--size-base: 0.9375rem; /* is about 15px, thought it would be better to do a hyper specific rem number instead of an absolute num */
 	--size-1: calc(var(--size-base) * var(--ratio));
 	--size-2: calc(var(--size-1) * var(--ratio));
 	--size-3: calc(var(--size-2) * var(--ratio));
@@ -368,7 +368,7 @@ h2 {
 	position: relative;
 	background-color: var(--paper);
 	border: var(--rule-thick) solid var(--ink);
-	max-inline-size: 26rem;
+	max-inline-size: 26rem; /*I want it relative to the size of the text*/
 	margin-block: var(--space-double);
 	margin-inline: auto;
 	padding-inline: var(--space);
@@ -644,13 +644,20 @@ footer {
 }
 
 /* png & svg*/
+.masthead {
+	align-items: start;
+	display: flex;
+	gap: var(--space);
 
-.chop {
-	block-size: var(--space-double);
-	display: inline-block;
-	margin-inline-end: var(--space-half);
-	rotate: var(--tilt);
-	vertical-align: middle;
+	.chop {
+		block-size: calc(var(--size-4) * 1.1); /*1.1 because it is the line height of the landing title's line height!*/
+		flex-shrink: 0;
+		margin-block-start: var(--space-half);
+
+		@media (min-width: 48rem) {
+			block-size: calc(var(--size-title) * 1.1);
+		}
+	}
 }
 
 .arrow {
