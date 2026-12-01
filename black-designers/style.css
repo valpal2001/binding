@@ -5,10 +5,12 @@
 	--ink-soft: #a29d94;
 	--stamp: #e0503f;
 	--ghost: #45423e;
-	--highlight: #fff200;	/* highlighter yellow for callouts, finally giving the designers the callout they deserve */
 	--highlight-ink: var(--kraft);
 }
 
+mark {
+	color: var(--kraft);
+}
 .label {
 	margin-block: var(--space-double);
 }

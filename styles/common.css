@@ -6,6 +6,8 @@
 	--stamp: #c8372d;
 	--ink-soft: #5c5b58;
 	--ghost: #dcdcdc;
+	--highlight: #fff200;
+
 
 	/* Typefaces */
 	--display: 'Archivo Narrow', sans-serif;
@@ -96,7 +98,7 @@ p a {
 }
 
 mark {
-	background-color: yellow;
+	background-color: var(--highlight);
 	padding-inline: 0.1em;
 }
 
