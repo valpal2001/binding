@@ -84,7 +84,10 @@ p a {
 	}
 }
 
-
+mark {
+	background-color: yellow;
+	padding-inline: 0.1em;
+}
 
 /* Headings */
 
@@ -531,9 +534,15 @@ footer h2 {
 	padding: var(--space);
 
 	h2 {
-		border-block-start: none;
+		border: none;
+		border-block-start: var(--rule-thick) solid var(--ink);
+		color: var(--ink);
+		display: block;
 		font-size: var(--size-1);
-		padding-block-start: 0;
+		line-height: var(--leading-display);
+		padding-block-start: var(--space-half);
+		padding-inline: 0;
+		rotate: none;
 	}
 
 	li {
