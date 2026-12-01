@@ -103,7 +103,7 @@ h1 {
 }
 
 h2 {
-	font-size: var(--size-2);
+	font-size: var(--size-3);
 	border-block-start: var(--rule-thick) solid var(--ink);
 	padding-block-start: var(--space-half);
 	margin-block-end: var(--space);
