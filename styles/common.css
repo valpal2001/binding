@@ -356,7 +356,8 @@ h2 {
 	font-weight: 700;
 	gap: var(--space-half) var(--space-double);
 	line-height: var(--leading-display);
-	padding-block: var(--space-half);
+	margin-block-start: calc(var(--space) * -1); /*pull the top bar up*/
+	padding-block: calc(var(--space) + var(--space-half)) var(--space-half); /*fill in the extra 20-ish px top padding , keep original bottom padding*/
 	text-transform: uppercase;
 
 
@@ -590,7 +591,7 @@ address {
 		padding-block-start: var(--space-half);
 	}
 
-	
+
 /*each font in colophone looks like its own*/
 
 .font-display {
