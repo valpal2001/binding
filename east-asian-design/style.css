@@ -2,20 +2,6 @@
 	background-color: var(--kraft);
 }
 
-.pull-quote {
-	border: var(--rule-thick) solid var(--stamp);
-	color: var(--stamp);
-	font-family: var(--display);
-	font-size: var(--size-1);
-	font-weight: 700;
-	line-height: var(--leading-display);
-	margin-block: var(--space-double);
-	padding: var(--space);
-	rotate: calc(var(--tilt) / 2);
-	text-transform: uppercase;
-	text-wrap: balance;
-}
-
 header h1 {
 	hyphens: auto;
 }
