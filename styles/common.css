@@ -47,6 +47,8 @@
 	--measure: 66ch;
 }
 
+
+
 .missing {
 	color: var(--ghost);
 }
@@ -100,6 +102,10 @@ p a {
 mark {
 	background-color: var(--highlight);
 	padding-inline: 0.1em;
+}
+
+cite {
+	font-style: italic;
 }
 
 /* Headings */
