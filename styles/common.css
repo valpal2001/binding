@@ -60,6 +60,10 @@
 
 /* the basics */
 
+html {
+	scroll-behavior: smooth;
+}
+
 body {
 	background-color: var(--kraft);
 	color: var(--ink);
@@ -184,10 +188,6 @@ header hgroup p {
 	text-transform: uppercase;
 }
 
-html {
-	scroll-behavior: smooth;
-}
-
 h2 {
 	scroll-margin-block-start: var(--space-triple);
 }
@@ -262,7 +262,7 @@ h2 {
 	}
 }
 
-@media (min-width: 48rem) {
+@media (min-width: 
 	.note main {
 		column-gap: var(--space-double);
 		display: grid;
