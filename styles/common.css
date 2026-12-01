@@ -73,7 +73,7 @@ body {
 	padding-block: var(--space);
 	padding-inline: var(--space);
 
-	@media (min-width: 48rem) {
+	@media (min-width: 768px) {
 		padding-inline: var(--space-double);
 	}
 }
@@ -159,7 +159,7 @@ header h1,
 	line-height: 0.9;
 	margin-block: var(--space-half) var(--space);
 
-	@media (min-width: 48rem) {
+	@media (min-width: 768px) {
 		font-size: var(--size-title);
 	}
 }
@@ -203,6 +203,7 @@ h2 {
 
 	.chop {
 		display: inline-block;
+		inline-size: var(--space-double);
 		margin-inline-end: var(--space-half);
 		rotate: var(--tilt);
 		vertical-align: middle;
@@ -262,7 +263,7 @@ h2 {
 	}
 }
 
-@media (min-width: 
+@media (min-width: 768px) {
 	.note main {
 		column-gap: var(--space-double);
 		display: grid;
@@ -310,7 +311,7 @@ h2 {
 
 }
 
-@media (min-width: 48rem) {
+@media (min-width: 768px) {
 	.note main {
 		column-gap: var(--space-double);
 		display: grid;
@@ -362,7 +363,7 @@ h2 {
 
 
 
-	@media (min-width: 48rem) {
+	@media (min-width: 768px) {
 		position: sticky;
 		inset-block-start: 0;
 		z-index: 1;
@@ -666,7 +667,7 @@ footer {
 		color: var(--stamp);
 	}
 
-	@media (min-width: 48rem) {
+	@media (min-width: 768px) {
 		grid-column: 1 / -1;
 	}
 }
@@ -785,7 +786,7 @@ footer {
 		flex-shrink: 0;
 		margin-block-start: var(--space-half);
 
-		@media (min-width: 48rem) {
+		@media (min-width: 768px) {
 			block-size: calc(var(--size-title) * 2.2);
 		}
 	}
