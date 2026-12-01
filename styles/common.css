@@ -578,11 +578,35 @@ footer h2 {
 		}
 	}
 
-	.update {
+		p {
 		font-size: var(--size-small);
 		margin-block-start: var(--space);
 	}
 }
+
+/*each font in colophone looks like its own*/
+
+.font-display {
+		font-family: var(--display);
+		letter-spacing: normal;
+	}
+
+	.font-text {
+		font-family: var(--text);
+	}
+
+	.font-hanzi {
+		font-family: var(--hanzi);
+		font-weight: 900;
+	}
+
+	.font-barcode {
+		font-family: var(--barcode);
+		font-size: var(--size-2);
+		letter-spacing: normal;
+		line-height: 1;
+		vertical-align: middle;
+	}
 
 /* Bibliography: the item list */
 
@@ -749,12 +773,12 @@ footer {
 	gap: var(--space);
 
 	.chop {
-		block-size: calc(var(--size-4) * 1.1); /*1.1 because it is the line height of the landing title's line height!*/
+		block-size: calc(var(--size-4) * 2.2); /*two lines of the landing title × line-height 1.1*/
 		flex-shrink: 0;
 		margin-block-start: var(--space-half);
 
 		@media (min-width: 48rem) {
-			block-size: calc(var(--size-title) * 1.1);
+			block-size: calc(var(--size-title) * 2.2);
 		}
 	}
 }
