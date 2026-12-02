@@ -45,6 +45,9 @@
 	--rule-thick: 3px;
 	--tilt: -3deg;
 	--measure: 66ch;
+
+	/* Motion */
+	--duration: 0.2s;
 }
 
 
