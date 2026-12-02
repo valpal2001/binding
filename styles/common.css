@@ -19,7 +19,7 @@
 	--ratio: calc(4 / 3);
 	--size-small: calc(1rem / var(--ratio));
 	--size-base: 1rem;
-	--size-text: 0.9375rem;
+	--size-text: 0.9375rem; /* this is 15px*/
 	--size-1: calc(var(--size-base) * var(--ratio));
 	--size-2: calc(var(--size-1) * var(--ratio));
 	--size-3: calc(var(--size-2) * var(--ratio));
@@ -50,8 +50,7 @@
 	--duration: 0.2s;
 }
 
-
-
+/*The greyed out text in headings*/
 .missing {
 	color: var(--ghost);
 }
@@ -63,6 +62,7 @@
 
 /* the basics */
 
+/*scrolling and link clicking behaviour*/
 @media (prefers-reduced-motion: no-preference) {
 	html {
 		scroll-behavior: smooth;
@@ -93,13 +93,14 @@ body {
 	padding-inline: var(--space);
 
 	@media (width >= 768px) {
-		padding-inline: var(--space-double);
+	padding-inline: var(--space-double);
 	}
 }
 
 .note main {
 	margin-block-start: var(--space-triple);
 }
+
 
 article {
 	margin-inline: auto;
@@ -111,6 +112,15 @@ article {
 	}
 }
 
+mark {
+	background-color: var(--highlight);
+	padding-inline: 0.1em;
+}
+
+cite {
+	font-style: italic;
+}
+
 /* Footnote markers*/
 p a {
 	font-size: var(--size-small);
@@ -120,15 +130,6 @@ p a {
 	&:hover {
 		text-decoration: underline;
 	}
-}
-
-mark {
-	background-color: var(--highlight);
-	padding-inline: 0.1em;
-}
-
-cite {
-	font-style: italic;
 }
 
 /* Headings */
@@ -162,9 +163,6 @@ h3 {
 	margin-block: var(--space) var(--space-half);
 }
 
-
-/*  Header  */
-
 header {
 	border-block-end: var(--rule-thick) solid var(--ink);
 	padding-block-end: var(--space);
@@ -187,12 +185,12 @@ header h1,
 	line-height: 1.1;
 }
 
-
 header hgroup p {
 	font-size: var(--size-base);
 	margin-block-start: var(--space-half);
 }
 
+/*Byline styling*/
 .byline {
 	font-size: var(--size-small);
 	font-weight: 700;
@@ -211,6 +209,7 @@ h2 {
 	scroll-margin-block-start: calc(var(--bar) + var(--space));
 }
 
+/* side section table of contents controls */
 .toc-toggle {
 	background-color: transparent;
 	border: none;
@@ -229,7 +228,7 @@ h2 {
 	}
 }
 
-/* Section nav (phones): a small card that pops up above the chop */
+/* Section nav */
 .table-of-contents {
 	background-color: var(--kraft);
 	border: var(--rule-thick) solid var(--ink);
@@ -311,7 +310,7 @@ h2 {
 		inline-size: auto;
 		max-block-size: none;
 		max-inline-size: none;
-		overflow-y: visible;
+		overflow-y: visible; /* lets content overflow the box without a scroll */
 		padding: 0;
 		position: sticky;
 		inset-block: calc(var(--bar) + var(--space-triple)) auto;
@@ -376,8 +375,8 @@ h2 {
 	font-weight: 700;
 	gap: var(--space-half) var(--space-double);
 	line-height: var(--leading-display);
-	margin-block-start: calc(var(--space) * -1); /*pull the top bar up*/
-	padding-block: calc(var(--space) + var(--space-half)) var(--space-half); /*fill in the extra 20-ish px top padding , keep original bottom padding*/
+	margin-block-start: calc(var(--space) * -1); /*pull the top bar up by one rem*/
+	padding-block: calc(var(--space) + var(--space-half)) var(--space-half); /*fill in the extra 20 px top padding , keep original bottom padding*/
 	text-transform: uppercase;
 
 
