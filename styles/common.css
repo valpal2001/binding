@@ -295,7 +295,7 @@ h2 {
 		overflow-y: visible;
 		padding: 0;
 		position: sticky;
-		inset-block: var(--space-triple) auto;
+		inset-block: calc(var(--bar) + var(--space-triple)) auto;
 		inset-inline: auto;
 
 		> .chop {
@@ -330,7 +330,7 @@ h2 {
 		flex-direction: column;
 		grid-column: 1;
 		grid-row: 1;
-		inset-block-start: var(--space-triple);
+		inset-block-start: calc(var(--bar) + var(--space-triple));
 		inset-block-end: auto;
 
 		.chop {
