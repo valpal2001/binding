@@ -25,7 +25,7 @@
 	--size-3: calc(var(--size-2) * var(--ratio));
 	--size-4: calc(var(--size-3) * var(--ratio));
 	--size-5: calc(var(--size-4) * var(--ratio));
-	--size-title: calc((var(--size-5) + var(--size-5) * var(--ratio)) / 2);
+	--size-title: calc((var(--size-5) + var(--size-5) * var(--ratio)) / 2); /* the equation is size 5 + one step bigger than size 5) ÷ 2, half between 5 and 6 was still too big */
 
 	/* Leading */
 	--leading: 1.6;
@@ -189,7 +189,7 @@ header hgroup p {
 }
 
 h2 {
-	scroll-margin-block-start: var(--space-triple);
+	scroll-margin-block-start: calc(var(--bar) + var(--space));
 }
 
 .toc-toggle {
