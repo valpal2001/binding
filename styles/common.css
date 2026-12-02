@@ -794,7 +794,16 @@ footer {
 
 .arrow {
 	block-size: var(--space-double);
-
 	vertical-align: middle;
+
+	path { fill: var(--stamp); }
+	line {
+		stroke: var(--stamp);
+		stroke-linecap: round;
+		stroke-width: 2;
+	}
 }
+
+a:hover .arrow path { fill: var(--ink); }
+a:hover .arrow line { stroke: var(--ink); }
 
