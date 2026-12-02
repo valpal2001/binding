@@ -379,8 +379,6 @@ h2 {
 	padding-block: calc(var(--space) + var(--space-half)) var(--space-half); /*fill in the extra 20 px top padding , keep original bottom padding*/
 	text-transform: uppercase;
 
-
-
 	@media (width >= 768px) {
 		position: sticky;
 		inset-block-start: 0;
@@ -406,6 +404,7 @@ h2 {
 			color: var(--stamp);
 		}
 
+	/* gives an underline to the page I'm currently on */
 		&[aria-current="page"] {
 			text-decoration: underline;
 			text-decoration-thickness: var(--rule-thick);
@@ -419,7 +418,6 @@ h2 {
 	}
 }
 
-
 /*  the shipping label  */
 
 .label {
@@ -432,7 +430,7 @@ h2 {
 	padding-inline: var(--space);
 	padding-block: var(--space);
 
-	/* description term and details of the label*/
+/* description term and details of the label*/
 	dt {
 		color: var(--ink-soft);
 		font-size: var(--size-small);
@@ -480,7 +478,6 @@ dd[lang="zh-Hant"] {
 		padding: var(--space-half) var(--space);
 		margin-block-end: calc(var(--space) * -1);
 	}
-/*the red stamp*/
 	.stamp {
 		position: absolute;
 		inset-block-start: 50%;
@@ -493,9 +490,7 @@ dd[lang="zh-Hant"] {
 	}
 }
 
-
-
-/*  Sections  */
+/*  Paragraph sections  */
 
 section > .barcode {
 	font-family: var(--barcode);
@@ -548,7 +543,6 @@ footer h2 {
 	}
 }
 
-/* Styling the paragraphs */
 .pull-quote {
 	border: var(--rule-thick) solid var(--stamp);
 	color: var(--stamp);
