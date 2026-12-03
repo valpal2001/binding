@@ -708,7 +708,6 @@ footer {
 	background-color: var(--paper);
 	border: var(--rule-thick) solid var(--ink);
 	color: var(--ink);
-	display: block;
 	padding-block-start: var(--space);
 	text-decoration: none;
 	display: flex;
