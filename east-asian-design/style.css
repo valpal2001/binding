@@ -1,3 +1,8 @@
+:root {
+	--focus-color: var(--stamp);
+	--focus-style: double;
+}
+
 .bibliography {
 	border-block-start: var(--rule-thick) dashed var(--ink);
 	margin-block-start: var(--space-triple);

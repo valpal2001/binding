@@ -50,6 +50,10 @@
 
 	/*Changing colors on svg*/
 	--arrow-hover: var(--ink);
+
+	/* Boarder for focus visible */
+	--focus-color: var(--kraft);
+	--focus-style: solid;
 }
 
 
@@ -64,6 +68,11 @@ a {
 	@media (prefers-reduced-motion: no-preference) {
 		transition: color var(--duration) ease;
 	}
+}
+
+:focus-visible {
+	outline: var(--rule-thick) var(--focus-style) var(--focus-color);
+	outline-offset: var(--space-half);
 }
 
 /* the basics */
@@ -283,11 +292,6 @@ header hgroup p {
 		&:hover {
 			color: var(--stamp);
 		}
-
-		&:focus-visible {
-			outline: var(--rule-thick) solid var(--stamp);
-			outline-offset: var(--space-half);
-		}
 	}
 
 .note & {
@@ -370,11 +374,6 @@ header hgroup p {
 			text-decoration: underline;
 			text-decoration-thickness: var(--rule-thick);
 			text-underline-offset: 0.2em;
-		}
-
-		&:focus-visible {
-			outline: var(--rule-thick) solid var(--stamp);
-			outline-offset: var(--space-half);
 		}
 	}
 }
@@ -695,12 +694,6 @@ address {
 	&:hover {
 		background-color: var(--kraft);
 	}
-
-/* click tab for a surprise red boarder */
-	&:focus-visible {
-		outline: var(--rule-thick) solid var(--stamp);
-		outline-offset: var(--space-half);
-	}
 }
 
 .intro {
@@ -745,7 +738,7 @@ address {
 }
 
 .arrow {
-		block-size: var(--space-double);
+	block-size: var(--space-double);
 	vertical-align: middle;
 
 	path {

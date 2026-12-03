@@ -13,3 +13,8 @@
 		rotate: var(--tilt);
 	}
 }
+
+:root {
+	--focus-color: var(--ink);
+	--focus-style: dashed;
+}

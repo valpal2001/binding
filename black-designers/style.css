@@ -7,7 +7,10 @@
 	--ghost: #45423e;
 	--arrow: var(--ink);
 	--arrow-hover: var(--stamp);
+	--focus-color: var(--highlight);
+	--focus-style: solid;
 }
+
 /* For readers who ask for more contrast, the missing words come back */
 @media (prefers-contrast: more) {
 	:root {
@@ -18,4 +21,5 @@
 mark {
 	color: var(--kraft);
 }
+
 
