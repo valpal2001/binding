@@ -143,7 +143,6 @@ del {
 }
 
 ins {
-	text-decoration: none;
 	font-weight: 900;
 }
 
@@ -168,7 +167,6 @@ small {
 p a {
 	font-size: var(--size-small);
 	font-weight: 700;
-	text-decoration: none;
 
 	&:hover {
 		text-decoration: underline;
@@ -184,11 +182,6 @@ h2 {
 	line-height: var(--leading-display);
 	text-transform: uppercase;
 	text-wrap: balance;
-}
-
-h1 {
-	font-size: var(--size-3);
-	margin-block: var(--space-double) var(--space);
 }
 
 h2 {
@@ -252,10 +245,6 @@ header hgroup p {
 
 /* side section table of contents controls */
 .toc-toggle {
-	background-color: transparent;
-	border: none;
-	cursor: pointer;
-	padding: 0;
 	position: fixed;
 	inset-block-end: var(--space);
 	inset-inline-start: var(--space);
@@ -282,7 +271,6 @@ header hgroup p {
 	font-weight: 700;
 	inline-size: 14rem;
 	letter-spacing: var(--tracking);
-	margin: 0;
 	max-block-size: 60vh;
 	max-inline-size: 80vw;
 	overflow-y: auto;
@@ -298,12 +286,6 @@ header hgroup p {
 
 	> .chop {
 		display: none;
-	}
-
-	ol {
-		list-style: none;
-		margin: 0;
-		padding: 0;
 	}
 
 	li + li {
@@ -378,9 +360,6 @@ header hgroup p {
 		display: flex;
 		flex-wrap: wrap;
 		gap: var(--space-half) var(--space);
-		list-style: none;
-		margin: 0;
-		padding: 0;
 	}
 
 	li {
@@ -410,7 +389,6 @@ header hgroup p {
 	color: var(--stamp);
 	border: var(--rule-thick) solid var(--stamp);
 	line-height: var(--leading);
-	padding-block: 0;
 	padding-inline: var(--space-half);
 	rotate: var(--tilt);
 }
@@ -445,7 +423,6 @@ dd {
 
 	del {
 		display: block;
-		line-height: var(--leading-display);
 	}
 
 	.country {
@@ -482,7 +459,6 @@ dd[lang="zh-Hant"] {
 		position: absolute;
 		inset-block-start: 30%;
 		inset-inline-end: calc(var(--space-half) * -1);
-		margin-block-start: 0;
 		font-family: var(--display);
 		font-weight: 700;
 		font-size: var(--size-2);
@@ -645,9 +621,6 @@ address {
 	display: flex;
 	flex-wrap: wrap;
 	gap: var(--space);
-	list-style: none;
-	margin: 0;
-	padding: 0;
 
 	li {
 		display: flex;
