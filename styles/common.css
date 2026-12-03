@@ -36,7 +36,7 @@
 	--space-half: calc(var(--space) / 2);
 	--space-double: calc(var(--space) * 2);
 	--space-triple: calc(var(--space) * 3);
-	--bar: calc(var(--space-double) + var(--space) + var(--rule-thick)); /* Height of the top bar: arrow + padding + rule */
+	--bar: calc(var(--space-double) + var(--space-double) + var(--rule-thick)); /* Height of the top bar: arrow + (text+leading) + rule */
 
 
 	/* Details */
