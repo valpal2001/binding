@@ -1,14 +1,16 @@
 :root {
-	/* Colors */
+	/* Colors:light mode */
 	--kraft: #cdb48c;
 	--ink: #1a1a1a;
 	--paper: #f7f3ea;
 	--stamp: #c8372d;
-	--arrow: #c8372d;
+	--arrow: var(--stamp);
 	--ink-soft: #5c5b58;
 	--ghost: #dcdcdc;
 	--highlight: #fff200;
-
+	--sheet: #ffffff;
+	--sheet-line: #ececec;
+	--mark-ink: #1a1a1a;
 
 	/* Typefaces */
 	--display: 'Archivo Narrow', sans-serif;
@@ -58,6 +60,21 @@
 	--card-hover: var(--kraft);
 }
 
+/* Colors: Dark mode */
+@media (prefers-color-scheme: dark) {
+	:root {
+		--kraft: #211c16;
+		--paper: #2e2820;
+		--ink: #f1e9d8;
+		--ink-soft: #b9ad98;
+		--ghost: #4a4238;
+		--stamp: #c8372d;
+		--arrow: var(--stamp);
+		--sheet: #17130f;
+		--sheet-line: var(--paper);
+		--focus-color: #cdb48c;
+	}
+}
 
 /*scrolling and link clicking behaviour*/
 html {
@@ -130,6 +147,8 @@ article {
 mark {
 	background-color: var(--highlight);
 	padding-inline: 0.1em;
+	color: var(--mark-ink);
+
 }
 
 em, cite {
@@ -670,6 +689,8 @@ address {
 /* each article gets diff styling and hover states */
 	&[href="white-supremacy/"] {
 		--paper: #ffffff;
+		--ink: #1a1a1a;
+		--ink-soft: #5c5b58;
 		--card-hover: var(--highlight);
 	}
 
@@ -693,11 +714,11 @@ address {
 }
 
 .landing {
-	background-color: #ffffff;
+	background-color: var(--sheet);
 	background-image: repeating-linear-gradient(
 		to bottom,
 		transparent 0 calc(var(--space) - var(--rule-thin)),
-		#ececec 0 var(--space)
+		var(--sheet-line) 0 var(--space)
 	);
 }
 

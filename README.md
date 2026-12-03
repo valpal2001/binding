@@ -29,3 +29,4 @@ Week two: No new AI chat to be added at phase two of the project. Only simple qu
 Week three: After our discussion in class, I've returned to Claude chat with the agent MD filed for more consistency with course material. Here is my updated linked chats with Claude:
 https://claude.ai/share/fafde7e5-5264-4d42-aa5e-fc5859a6bda6
 https://claude.ai/share/662fae4a-f947-4b89-bf57-549cc5a29e11
+https://claude.ai/share/169e5617-2187-4fa6-a7fc-2fddc5272b0c

@@ -3,6 +3,12 @@
 	--focus-style: double;
 }
 
+@media (prefers-color-scheme: dark) {
+	:root {
+		--kraft: #604112;
+	}
+}
+
 .bibliography {
 	border-block-start: var(--rule-thick) dashed var(--ink);
 	margin-block-start: var(--space-triple);

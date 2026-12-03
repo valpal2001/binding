@@ -1,7 +1,14 @@
+/* Light mode colors */
 :root {
 	--kraft: #ffffff;
 	--focus-color: var(--ink);
 	--focus-style: dashed;
+}
+/* Dark mode colors */
+@media (prefers-color-scheme: dark) {
+	:root {
+		--kraft: #0f0d0a; /* the whitest page becomes the darkest */
+	}
 }
 
 .abstract {
