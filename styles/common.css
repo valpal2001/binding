@@ -393,6 +393,14 @@ header hgroup p {
 	white-space: nowrap;
 }
 
+dt {
+	color: var(--ink-soft);
+	font-size: var(--size-small);
+	letter-spacing: var(--tracking);
+	padding-block-start: var(--space-half);
+	text-transform: uppercase;
+}
+
 .label {
 	position: relative;
 	background-color: var(--paper);
@@ -401,15 +409,6 @@ header hgroup p {
 	margin-block: var(--space-double);
 	margin-inline: auto;
 	padding: var(--space);
-
-/* description term and details of the label*/
-	dt {
-		color: var(--ink-soft);
-		font-size: var(--size-small);
-		text-transform: uppercase;
-		letter-spacing: var(--tracking);
-		padding-block-start: var(--space-half);
-	}
 
 dd {
 		font-family: var(--display);
@@ -652,14 +651,6 @@ address {
 
 	dd {
 		padding-block-end: var(--space-half);
-	}
-
-	dt {
-		color: var(--ink-soft);
-		font-size: var(--size-small);
-		letter-spacing: var(--tracking);
-		padding-block-start: var(--space-half);
-		text-transform: uppercase;
 	}
 
 	.summary {
