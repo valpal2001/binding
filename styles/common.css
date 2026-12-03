@@ -468,7 +468,7 @@ dd[lang="zh-Hant"] {
 	}
 	.stamp {
 		position: absolute;
-		inset-block-start: 50%;
+		inset-block-start: 30%;
 		inset-inline-end: calc(var(--space-half) * -1);
 		margin-block-start: 0;
 		font-family: var(--display);
