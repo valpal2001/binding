@@ -734,10 +734,13 @@ footer {
 	);
 }
 
-.landing main > .arrow {
-	display: inline;
-	position: relative;
-	inset-block-start: var(--space-half);
+.landing main {
+	> .arrow,
+	> .stamp {
+		position: relative;
+		inset-block-start: var(--space-half); 
+		vertical-align: middle;
+	}
 }
 
 /* png & svg*/
