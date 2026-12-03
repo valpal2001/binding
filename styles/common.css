@@ -653,9 +653,8 @@ address {
 }
 /* indiv card styling */
 .card {
-	--card-bg: var(--paper);
 	--card-hover: var(--kraft);
-	background-color: var(--card-bg);
+	background-color: var(--paper);
 	border: var(--rule-thick) solid var(--ink);
 	color: var(--ink);
 	text-decoration: none;
@@ -716,11 +715,6 @@ address {
 	}
 
 /* each article gets diff styling and hover states */
-	&[href="east-asian-design/"] {
-		--card-bg: var(--kraft);
-		--card-hover: var(--paper);
-	}
-
 	&[href="white-supremacy/"] {
 		--paper: #ffffff;
 		--card-hover: var(--highlight);
