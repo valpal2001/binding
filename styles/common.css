@@ -429,6 +429,11 @@ dd {
 		padding-block-end: var(--space-half);
 	}
 
+	del {
+		display: block;
+		line-height: var(--leading-display);
+	}
+
 	.country {
 		font-size: var(--size-3);
 	}
