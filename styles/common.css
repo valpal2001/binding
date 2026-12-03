@@ -393,6 +393,13 @@ header hgroup p {
 	rotate: var(--tilt);
 }
 
+.barcode {
+	font-family: var(--barcode);
+	font-size: var(--size-4);
+	line-height: var(--leading-display);
+	overflow: hidden;
+	white-space: nowrap;
+}
 
 .label {
 	position: relative;
@@ -445,15 +452,10 @@ dd[lang="zh-Hant"] {
 	}
 
 	.barcode {
-		font-family: var(--barcode);
-		font-size: var(--size-4);
-		line-height: var(--leading-display);
-		white-space: nowrap;
-		overflow: hidden;
 		border-block-start: var(--rule-thick) solid var(--ink);
+		margin-block-end: calc(var(--space) * -1);
 		margin-inline: calc(var(--space) * -1);
 		padding: var(--space-half) var(--space);
-		margin-block-end: calc(var(--space) * -1);
 	}
 	.stamp {
 		position: absolute;
@@ -469,12 +471,8 @@ dd[lang="zh-Hant"] {
 /*  Paragraph sections  */
 
 section > .barcode {
-	font-family: var(--barcode);
 	font-size: var(--size-3);
-	line-height: var(--leading-display);
 	margin-block: calc(var(--space-half) * -1) var(--space);
-	overflow: hidden;
-	white-space: nowrap;
 }
 
 section,
@@ -678,11 +676,6 @@ address {
 
 	.barcode {
 		border-block-start: var(--rule-thick) solid var(--ink);
-		font-family: var(--barcode);
-		font-size: var(--size-4);
-		line-height: var(--leading-display);
-		overflow: hidden;
-		white-space: nowrap;
 		margin-block-start: auto;
 		padding-block: var(--space);
 	}
