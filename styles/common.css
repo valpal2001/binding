@@ -84,6 +84,20 @@ body {
 
 .note main {
 	margin-block-start: var(--space-triple);
+
+	@media (width >= 768px) {
+		column-gap: var(--space-double);
+		display: grid;
+		grid-template-columns: 10rem minmax(0, 1fr);
+
+		> * {
+			grid-column: 2;
+		}
+
+		> .next {
+			grid-column: 1 / -1;
+		}
+	}
 }
 
 article {
@@ -214,7 +228,7 @@ header hgroup p {
 	@media (width >= 768px) {
 		display: none;
 	}
-}
+
 
 	.chop {
 		display: inline-block;
@@ -223,7 +237,7 @@ header hgroup p {
 		rotate: var(--tilt);
 		vertical-align: middle;
 	}
-
+}
 
 /* Section nav */
 .table-of-contents {
@@ -276,76 +290,41 @@ header hgroup p {
 			outline-offset: var(--space-half);
 		}
 	}
-}
-	.toc-toggle {
-		display: none;
-	}
 
-	.note .table-of-contents {
-		align-items: start;
-		align-self: start;
-		background-color: transparent;
-		block-size: auto;
-		border: none;
-		display: flex;
-		flex-direction: column;
-		gap: var(--space);
-		grid-column: 1;
-		grid-row: 1;
-		inline-size: auto;
-		max-block-size: none;
-		max-inline-size: none;
-		overflow-y: auto;
-		padding: 0;
-		position: sticky;
-		inset-block: calc(var(--bar) + var(--space-triple)) auto;
-		inset-inline: auto;
-
-		> .chop {
-			display: block;
-			inline-size: var(--space-triple);
-			rotate: var(--tilt);
-		}
-
-		li + li {
-			border-block-start: none;
-		}
-	}
-
-@media (width >= 768px) {
-	.note main {
-		column-gap: var(--space-double);
-		display: grid;
-		grid-template-columns: 10rem minmax(0, 1fr);
-
-		> * {
-			grid-column: 2;
-		}
-	}
-
-	.note .table-of-contents {
-		align-items: start;
-		align-self: start;
-		background-color: transparent;
-		border-block-start: none;
-		flex-direction: column;
-		grid-column: 1;
-		grid-row: 1;
-		inset-block-start: calc(var(--bar) + var(--space-triple));
-		inset-block-end: auto;
-
-		.chop {
-			inline-size: var(--space-triple);
-		}
-
-		ol {
+.note & {
+		@media (width >= 768px) {
+			align-items: start;
+			align-self: start;
+			background-color: transparent;
+			block-size: auto;
+			border: none;
+			display: flex;
 			flex-direction: column;
-			gap: var(--space-half);
-			overflow-x: auto;
-			white-space: normal;
+			gap: var(--space);
+			grid-column: 1;
+			grid-row: 1;
+			inline-size: auto;
+			inset-block: calc(var(--bar) + var(--space-triple)) auto;
+			inset-inline: auto;
+			max-block-size: none;
+			max-inline-size: none;
+			overflow-y: visible;
+			padding: 0;
+			position: sticky;
+
+			> .chop {
+				display: block;
+				inline-size: var(--space-triple);
+				rotate: var(--tilt);
+			}
+
+			li + li {
+				border-block-start: none;
+			}
 		}
 	}
 }
+
 .topbar {
 	align-items: center;
 	min-block-size: var(--bar);
@@ -403,8 +382,7 @@ header hgroup p {
 
 /*  the shipping label  */
 
-.stamp,
-footer h2 {
+.stamp {
 	display: inline-block;
 	color: var(--stamp);
 	border: var(--rule-thick) solid var(--stamp);
@@ -581,10 +559,13 @@ footer {
 }
 
 address {
-		border-block-start: var(--rule-thin) solid var(--ink);
-		margin-block-start: var(--space);
-		padding-block-start: var(--space-half);
-	}
+	border-block-start: var(--rule-thin) solid var(--ink);
+	font-size: var(--size-small);
+	letter-spacing: var(--tracking);
+	margin-block-start: var(--space-half);
+	padding-block-start: var(--space-half);
+	text-transform: uppercase;
+}
 
 
 /*each font in colophon looks like its own*/
@@ -638,15 +619,7 @@ footer {
 		padding-inline: var(--space-half);
 		rotate: var(--tilt);
 	}
-
-	address {
-		font-size: var(--size-small);
-		text-transform: uppercase;
-		letter-spacing: var(--tracking);
-		margin-block-start: var(--space-half);
-	}
 }
-
 
 /*Bottom button next note styling */
 .next {
@@ -661,12 +634,7 @@ footer {
 	a:hover {
 		color: var(--stamp);
 	}
-
-	@media (width >= 768px) {
-		grid-column: 1 / -1;
-	}
 }
-
 /*landing page article cards*/
 .cards {
 	display: flex;
@@ -689,19 +657,19 @@ footer {
 	color: var(--ink);
 	text-decoration: none;
 	display: flex;
-		flex: 1;
+	flex: 1;
 	flex-direction: column;
 	min-inline-size: 0;
 	overflow-wrap: break-word;
 	padding-block-start: var(--space-double);
 
-		@media (prefers-reduced-motion: no-preference) {
+	@media (prefers-reduced-motion: no-preference) {
 		transition:
 			background-color var(--duration) ease,
 			color var(--duration) ease;
 	}
 
-> * {
+	> * {
 		padding-inline: var(--space);
 	}
 
@@ -735,7 +703,6 @@ footer {
 		font-size: var(--size-4);
 		line-height: var(--leading-display);
 		overflow: hidden;
-		padding-block: var(--space-half);
 		white-space: nowrap;
 		margin-block-start: auto;
 		padding-block: var(--space);
@@ -817,3 +784,4 @@ footer {
 		}
 	}
 }
+
