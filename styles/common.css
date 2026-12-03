@@ -142,10 +142,6 @@ del {
 	text-decoration-thickness: var(--rule-thick);
 }
 
-ins {
-	font-weight: 900;
-}
-
 small {
 	font-size: var(--size-small);
 	letter-spacing: var(--tracking);
@@ -266,7 +262,6 @@ header hgroup p {
 .table-of-contents {
 	background-color: var(--kraft);
 	border: var(--rule-thick) solid var(--ink);
-	color: var(--ink);
 	font-size: var(--size-small);
 	font-weight: 700;
 	inline-size: 14rem;
@@ -295,7 +290,6 @@ header hgroup p {
 	a {
 		display: block;
 		padding-block: var(--space-half);
-		text-decoration: none;
 
 		&:hover {
 			color: var(--stamp);
@@ -367,8 +361,6 @@ header hgroup p {
 	}
 
 	a {
-		text-decoration: none;
-
 		&:hover {
 			color: var(--stamp);
 		}
@@ -719,7 +711,7 @@ address {
 }
 
 .landing main {
-	> a> .arrow,
+	> a > .arrow,
 	> .stamp {
 		position: relative;
 		inset-block-start: var(--space-half);
