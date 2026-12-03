@@ -643,7 +643,8 @@ footer {
 	}
 }
 
-/*next*/
+
+/*Bottom button next note styling */
 .next {
 	border-block-start: var(--rule-thick) solid var(--ink);
 	font-family: var(--display);
@@ -677,7 +678,7 @@ footer {
 		min-inline-size: 0;
 	}
 }
-
+/* indiv card styling */
 .card {
 	background-color: var(--paper);
 	border: var(--rule-thick) solid var(--ink);
@@ -695,7 +696,6 @@ footer {
 			background-color var(--duration) ease,
 			color var(--duration) ease;
 	}
-
 
 > * {
 		padding-inline: var(--space);
@@ -741,6 +741,7 @@ footer {
 		background-color: var(--kraft);
 	}
 
+/* click tab for a surprise red boarder */
 	&:focus-visible {
 		outline: var(--rule-thick) solid var(--stamp);
 		outline-offset: var(--space-half);
