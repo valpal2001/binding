@@ -552,15 +552,7 @@ footer {
 	padding: var(--space);
 
 	h2 {
-		border: none;
-		border-block-start: var(--rule-thick) solid var(--ink);
-		color: var(--ink);
-		display: block;
 		font-size: var(--size-1);
-		line-height: var(--leading-display);
-		padding-block-start: var(--space-half);
-		padding-inline: 0;
-		rotate: none;
 	}
 
 	li {
