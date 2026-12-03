@@ -272,18 +272,6 @@ header hgroup p {
 		}
 	}
 }
-
-@media (width >= 768px) {
-	.note main {
-		column-gap: var(--space-double);
-		display: grid;
-		grid-template-columns: 10rem minmax(0, 1fr);
-
-		> * {
-			grid-column: 2;
-		}
-	}
-
 	.toc-toggle {
 		display: none;
 	}
@@ -318,8 +306,6 @@ header hgroup p {
 			border-block-start: none;
 		}
 	}
-
-}
 
 @media (width >= 768px) {
 	.note main {
