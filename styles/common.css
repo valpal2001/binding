@@ -54,17 +54,6 @@
 	--arrow-hover: var(--ink);
 }
 
-/*The greyed out text in headings*/
-.missing {
-	color: var(--ghost);
-}
-@media (prefers-contrast: more) {
-	:root {
-		--ghost: var(--ink);
-	}
-}
-
-/* the basics */
 
 /*scrolling and link clicking behaviour*/
 @media (prefers-reduced-motion: no-preference) {
@@ -87,6 +76,7 @@
 	}
 }
 
+/* the basics */
 body {
 	background-color: var(--kraft);
 	color: var(--ink);
@@ -125,6 +115,17 @@ cite {
 	font-style: italic;
 }
 
+/*The greyed out text in headings*/
+.missing {
+	color: var(--ghost);
+}
+@media (prefers-contrast: more) {
+	:root {
+		--ghost: var(--ink);
+	}
+}
+
+
 /* Footnote markers*/
 p a {
 	font-size: var(--size-small);
@@ -157,6 +158,7 @@ h2 {
 	border-block-start: var(--rule-thick) solid var(--ink);
 	padding-block-start: var(--space-half);
 	margin-block-end: var(--space);
+	scroll-margin-block-start: calc(var(--bar) + var(--space));
 }
 
 /* (“Filed as”) small label*/
@@ -207,10 +209,6 @@ header hgroup p {
 	font-size: var(--size-small);
 	letter-spacing: var(--tracking);
 	text-transform: uppercase;
-}
-
-h2 {
-	scroll-margin-block-start: calc(var(--bar) + var(--space));
 }
 
 /* side section table of contents controls */
@@ -424,6 +422,18 @@ h2 {
 
 /*  the shipping label  */
 
+.stamp,
+footer h2 {
+	display: inline-block;
+	color: var(--stamp);
+	border: var(--rule-thick) solid var(--stamp);
+	line-height: var(--leading);
+	padding-block: 0;
+	padding-inline: var(--space-half);
+	rotate: var(--tilt);
+}
+
+
 .label {
 	position: relative;
 	background-color: var(--paper);
@@ -508,18 +518,6 @@ section,
 footer {
 	margin-block-start: var(--space-double);
 }
-
-.stamp,
-footer h2 {
-	display: inline-block;
-	color: var(--stamp);
-	border: var(--rule-thick) solid var(--stamp);
-	line-height: var(--leading);
-	padding-block: 0;
-	padding-inline: var(--space-half);
-	rotate: var(--tilt);
-}
-
 
 /* Abstract */
 
