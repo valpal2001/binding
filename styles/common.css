@@ -325,7 +325,6 @@ header hgroup p {
 			align-items: start;
 			align-self: start;
 			background-color: transparent;
-			block-size: auto;
 			border: none;
 			display: flex;
 			flex-direction: column;
