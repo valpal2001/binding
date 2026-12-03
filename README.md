@@ -15,7 +15,7 @@ For note one, it was the concepts that explain why East Asia got the narrative i
 Note two reiterates and challenges the terms we've all grown comfortable with as designers. "Human-centered" (Who defined human?), clean design (what is unclean?).
 For note three, its the black designers that never got their moment in the light. This time, it's the only thing that matters.
 
-Ghost
+Citations made the texts italic , as if it was written in cursive.
 
 <!-- Type and Color palette choices -->
 Archivo Narrow is chosen for its no BS, tall, and straight to the point feel. The narrow aspect of it gives it a compact feeling, giving it more of a punch with the use of white space. IBM mono is chosen for its ability to best mimic the style of a typewriter, a style consistent with the print media documents design style I was going for. Noto Sans Traditional Chinese is stylistically minimal and a modest delivery of chinese characters; the best shot at showcasing the language to readers foreign to the language. Finally, to achieve the barcode effect, the most straightforward way was to use Libre Code 128. There are some easter eggs (none of them mean much).
