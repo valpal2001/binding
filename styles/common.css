@@ -720,7 +720,7 @@ footer {
 }
 
 .intro {
-	font-size: var(--size-base);
+	font-size: var(--size-text);
 	margin-block-end: var(--space-triple);
 	max-inline-size: var(--measure);
 }
@@ -736,8 +736,9 @@ footer {
 
 .landing main > .arrow {
 	display: inline;
+	position: relative;
+	inset-block-start: var(--space-half);
 }
-
 
 /* png & svg*/
 .masthead {
