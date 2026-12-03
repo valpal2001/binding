@@ -61,13 +61,14 @@
 }
 
 /* Colors: Dark mode */
+/* Dark mode done with consultation with Claude: https://claude.ai/share/169e5617-2187-4fa6-a7fc-2fddc5272b0c */
 @media (prefers-color-scheme: dark) {
 	:root {
-		--kraft: #211c16;
+		--kraft: #534434;
 		--paper: #2e2820;
 		--ink: #f1e9d8;
 		--ink-soft: #b9ad98;
-		--ghost: #776b5c;;
+		--ghost: #776b5c;
 		--stamp: #c8372d;
 		--arrow: var(--stamp);
 		--sheet: #17130f;
@@ -111,7 +112,7 @@ body {
 	padding-block: var(--space);
 	padding-inline: var(--space);
 
-	@media (width >= 768px) {
+@media (width >= 768px) {
 	padding-inline: var(--space-double);
 	}
 }
@@ -204,7 +205,7 @@ h2 {
 	border-block-start: var(--rule-thick) solid var(--ink);
 	padding-block-start: var(--space-half);
 	margin-block-end: var(--space);
-	scroll-margin-block-start: calc(var(--bar) + var(--space));
+	scroll-margin-block-start: calc(var(--bar) + var(--space)); /* this is so headings land below the sticky top bar when jumped to */
 }
 
 /* (“Filed as”) small label*/
@@ -315,7 +316,7 @@ header hgroup p {
 		}
 	}
 
-.note & {
+	.note & {
 		@media (width >= 768px) {
 			align-items: start;
 			align-self: start;
@@ -367,7 +368,7 @@ header hgroup p {
 	@media (width >= 768px) {
 		position: sticky;
 		inset-block-start: 0;
-		z-index: 1;
+		z-index: 1; /* keeps the sticky bar above the essay as it scrolls under */
 	}
 	ol {
 		display: flex;
@@ -384,7 +385,7 @@ header hgroup p {
 			color: var(--stamp);
 		}
 
-	/* gives an underline to the page I'm currently on */
+/* gives an underline to the page I'm currently on */
 		&[aria-current="page"] {
 			text-decoration: underline;
 			text-decoration-thickness: var(--rule-thick);
