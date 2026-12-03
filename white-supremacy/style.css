@@ -1,5 +1,7 @@
 :root {
 	--kraft: #ffffff;
+	--arrow: var(--ink);
+	--arrow-hover:var(--stamp);
 }
 
 .abstract {

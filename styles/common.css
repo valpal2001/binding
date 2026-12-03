@@ -48,6 +48,10 @@
 
 	/* Motion */
 	--duration: 0.2s;
+
+	/*Changing colors on svg*/
+	--arrow: var(--stamp);
+	--arrow-hover: var(--ink);
 }
 
 /*The greyed out text in headings*/
@@ -805,17 +809,26 @@ footer {
 }
 
 .arrow {
-	block-size: var(--space-double);
+		block-size: var(--space-double);
 	vertical-align: middle;
 
-	path { fill: var(--stamp); }
+	path {
+		fill: var(--arrow);
+	}
+
 	line {
-		stroke: var(--stamp);
+		stroke: var(--arrow);
 		stroke-linecap: round;
 		stroke-width: 2;
 	}
+
+	a:hover & {
+		path {
+			fill: var(--arrow-hover);
+		}
+
+		line {
+			stroke: var(--arrow-hover);
+		}
+	}
 }
-
-a:hover .arrow path { fill: var(--ink); }
-a:hover .arrow line { stroke: var(--ink); }
-

@@ -18,3 +18,4 @@ We draw invisible borders and make arbitrary meaning out of the color of our ski
 
 The design inspiration comes from the mailing aesthetic that documents the design history throughout the decades. All motifs are instances of human touch: Stamps that shows someone approved this message , highlighted a phrase that was important, scratched out a word that was forbidden.
 
+Highlights are used in the most important <things> each article wants to highlight. For note one, it was the concepts that explains why East Asia got the narrative it did in the history of design. For note three, its the black designers that never got their moment in the light.
