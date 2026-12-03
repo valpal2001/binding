@@ -52,10 +52,11 @@
 	/*Changing colors on svg*/
 	--arrow-hover: var(--ink);
 
-	/* Boarder for focus visible and hover*/
+	/* interactive things*/
 	--focus-color: var(--kraft);
 	--focus-style: solid;
 	--card-hover: var(--kraft);
+	cursor: crosshair;
 }
 
 
@@ -125,7 +126,7 @@ mark {
 	padding-inline: 0.1em;
 }
 
-cite {
+em, cite {
 	font-style: italic;
 }
 
@@ -138,6 +139,12 @@ del {
 ins {
 	text-decoration: none;
 	font-weight: 900;
+}
+
+small {
+	font-size: var(--size-small);
+	letter-spacing: var(--tracking);
+	text-transform: uppercase;
 }
 
 /*The greyed out text in headings*/
@@ -653,6 +660,7 @@ address {
 }
 /* indiv card styling */
 .card {
+	cursor: url("../images/arrow.svg") 27 25, auto;
 	--card-hover: var(--kraft);
 	background-color: var(--paper);
 	border: var(--rule-thick) solid var(--ink);
@@ -749,7 +757,7 @@ address {
 }
 
 .landing main {
-	> .arrow,
+	> a> .arrow,
 	> .stamp {
 		position: relative;
 		inset-block-start: var(--space-half);
