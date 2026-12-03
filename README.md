@@ -5,7 +5,9 @@ This is Valerie Hui's repository for Project 3: Binding.
 <!-- The idea behind the "book": -->
 We draw invisible borders and make arbitrary meaning out of the color of our skin and eyes. Here, authors argue that East Asian and Black-led design is weighed as less than the flattened white-centric, design-thinking-led industry. Between all the journals we write and the industry experts who claim they know best, which faction can tell us, designers from all walks of life, that they know best?
 
-The design inspiration comes from the mailing aesthetic that documents the design history throughout the decades. All motifs are instances of human touch: Stamps that show someone approved this message , highlighted a phrase that was important, scratched out a word that was forbidden.
+I chose articles related to design history, and each author comes from a drastically different background. Wen Huei Chou grew up graduated from a Taiwanese National University, Darin Buzon is a product designer and multidisciplinary artist based in New York, and Cheryl D. Holmes-Miller wrote the original article of Note 3 as an adaptation of her Pratt Institute master's thesis. These designers were bound to have wildly different opinions.
+
+So, how did we communicate our opinions before the world wide web? We had print, and that was the main inspiration: the mailing aesthetic that documented design history through decades. All motifs are instances of human touch: A Stamp shows that someone approved this message , a highlighted text means the writer deemed it important, and scratched out words meant it was an honest mistake.
 
 <!-- The inline styling -->
 <mark>Highlights are used in the most important takeaways each article wants to spotlight.

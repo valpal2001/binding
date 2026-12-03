@@ -22,4 +22,8 @@ mark {
 	color: var(--kraft);
 }
 
+.label del {
+	display: block;
+	line-height:var(--leading);
+}
 
