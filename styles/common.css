@@ -708,7 +708,6 @@ footer {
 	background-color: var(--paper);
 	border: var(--rule-thick) solid var(--ink);
 	color: var(--ink);
-	padding-block-start: var(--space);
 	text-decoration: none;
 	display: flex;
 		flex: 1;
@@ -751,7 +750,6 @@ footer {
 		font-family: var(--barcode);
 		font-size: var(--size-4);
 		line-height: var(--leading-display);
-		margin-block-start: var(--space);
 		overflow: hidden;
 		padding-block: var(--space-half);
 		white-space: nowrap;
