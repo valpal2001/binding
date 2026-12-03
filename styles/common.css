@@ -662,7 +662,6 @@ address {
 	background-color: var(--paper);
 	border: var(--rule-thick) solid var(--ink);
 	color: var(--ink);
-	text-decoration: none;
 	display: flex;
 	flex: 1;
 	flex-direction: column;
