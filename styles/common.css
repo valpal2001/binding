@@ -43,7 +43,7 @@
 	--rule-thin: 1px;
 	--rule-thick: 3px;
 	--tilt: -3deg;
-	--measure: 66ch;
+	--measure: 66ch; /*length of a line of text*/
 
 	/* Motion */
 	--duration: 0.2s;
@@ -201,6 +201,7 @@ header hgroup p {
 	text-transform: uppercase;
 }
 
+
 /* side section table of contents controls */
 .toc-toggle {
 	background-color: transparent;
@@ -210,6 +211,10 @@ header hgroup p {
 	position: fixed;
 	inset-block-end: var(--space);
 	inset-inline-start: var(--space);
+	@media (width >= 768px) {
+		display: none;
+	}
+}
 
 	.chop {
 		display: inline-block;
@@ -218,7 +223,6 @@ header hgroup p {
 		rotate: var(--tilt);
 		vertical-align: middle;
 	}
-}
 
 
 /* Section nav */
@@ -291,7 +295,7 @@ header hgroup p {
 		inline-size: auto;
 		max-block-size: none;
 		max-inline-size: none;
-		overflow-y: visible; /* lets content overflow the box without a scroll */
+		overflow-y: auto;
 		padding: 0;
 		position: sticky;
 		inset-block: calc(var(--bar) + var(--space-triple)) auto;
@@ -337,7 +341,7 @@ header hgroup p {
 		ol {
 			flex-direction: column;
 			gap: var(--space-half);
-			overflow-x: visible;
+			overflow-x: auto;
 			white-space: normal;
 		}
 	}
@@ -751,7 +755,7 @@ footer {
 .intro {
 	font-size: var(--size-base);
 	margin-block-end: var(--space-triple);
-	max-inline-size: 70ch;
+	max-inline-size: var(--measure);
 }
 
 .landing {
@@ -765,7 +769,6 @@ footer {
 
 .landing main > .arrow {
 	display: inline;
-	margin-block-start: var(--space-half);
 }
 
 
