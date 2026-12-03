@@ -49,7 +49,6 @@
 	--duration: 0.2s;
 
 	/*Changing colors on svg*/
-	--arrow: var(--stamp);
 	--arrow-hover: var(--ink);
 }
 
@@ -606,21 +605,6 @@ address {
 	}
 }
 
-
-/*  Footer: the stamp  */
-
-footer {
-	h2 {
-		display: inline-block;
-		color: var(--stamp);
-		border: var(--rule-thick) solid var(--stamp);
-		line-height: var(--leading);
-		padding-block: 0;
-		padding-inline: var(--space-half);
-		rotate: var(--tilt);
-	}
-}
-
 /*Bottom button next note styling */
 .next {
 	border-block-start: var(--rule-thick) solid var(--ink);
@@ -738,7 +722,7 @@ footer {
 	> .arrow,
 	> .stamp {
 		position: relative;
-		inset-block-start: var(--space-half); 
+		inset-block-start: var(--space-half);
 		vertical-align: middle;
 	}
 }

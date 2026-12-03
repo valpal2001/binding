@@ -3,6 +3,7 @@
 	--ink: #ffffff;
 	--paper: #2a2826;	/* label box: one step lighter than the page */
 	--ink-soft: #a29d94;
+	--stamp: #e0503f;
 	--ghost: #45423e;
 	--arrow: var(--ink);
 	--arrow-hover: var(--stamp);
