@@ -9,6 +9,7 @@
 	--ghost: #dcdcdc;
 	--highlight: #fff200;
 
+
 	/* Typefaces */
 	--display: 'Archivo Narrow', sans-serif;
 	--text: 'IBM Plex Mono', monospace;
@@ -51,9 +52,10 @@
 	/*Changing colors on svg*/
 	--arrow-hover: var(--ink);
 
-	/* Boarder for focus visible */
+	/* Boarder for focus visible and hover*/
 	--focus-color: var(--kraft);
 	--focus-style: solid;
+	--card-hover: var(--kraft);
 }
 
 
@@ -651,7 +653,9 @@ address {
 }
 /* indiv card styling */
 .card {
-	background-color: var(--paper);
+	--card-bg: var(--paper);
+	--card-hover: var(--kraft);
+	background-color: var(--card-bg);
 	border: var(--rule-thick) solid var(--ink);
 	color: var(--ink);
 	text-decoration: none;
@@ -708,7 +712,30 @@ address {
 	}
 
 	&:hover {
-		background-color: var(--kraft);
+		background-color: var(--card-hover);
+	}
+
+/* each article gets diff styling and hover states */
+	&[href="east-asian-design/"] {
+		--card-bg: var(--kraft);
+		--card-hover: var(--paper);
+	}
+
+	&[href="white-supremacy/"] {
+		--paper: #ffffff;
+		--card-hover: var(--highlight);
+	}
+
+	&[href="black-designers/"] {
+		--paper: #1a1a1a;
+		--ink: #ffffff;
+		--ink-soft: #c9c5bc;
+		--card-hover: #ffffff;
+
+		&:hover {
+			--ink: #1a1a1a;
+			--ink-soft: #5c5b58;
+		}
 	}
 }
 
