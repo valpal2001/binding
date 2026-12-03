@@ -5,22 +5,17 @@
 	--ink-soft: #a29d94;
 	--stamp: #e0503f;
 	--ghost: #45423e;
-	--arrow:#ffffff;
-	--arrow-hover:var(--stamp);
+	--arrow: var(--ink);
+	--arrow-hover: var(--stamp);
 }
-
-mark {
-	color: var(--kraft);
-}
-.label {
-	margin-block: var(--space-double);
-}
-
 /* For readers who ask for more contrast, the missing words come back */
 @media (prefers-contrast: more) {
 	:root {
 		--ghost: var(--ink);
 		--ink-soft: var(--ink);
 	}
+}
+mark {
+	color: var(--kraft);
 }
 

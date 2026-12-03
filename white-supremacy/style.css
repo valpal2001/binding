@@ -1,14 +1,5 @@
-:root {
-	--kraft: #ffffff;
-	--arrow: var(--ink);
-	--arrow-hover:var(--stamp);
-}
 
 .abstract {
-	background-color: var(--paper);
-	border: var(--rule-thin) solid var(--ink);
-	padding: var(--space);
-
 	h2 {
 		display: inline-block;
 		color: var(--stamp);

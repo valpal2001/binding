@@ -608,7 +608,7 @@ address {
 	}
 
 
-/*each font in colophone looks like its own*/
+/*each font in colophon looks like its own*/
 
 .font-display {
 		font-family: var(--display);
@@ -699,7 +699,7 @@ footer {
 	li {
 		display: flex;
 		flex: 1 1 18rem;
-		min-width: 0;
+		min-inline-size: 0;
 	}
 }
 
@@ -711,7 +711,7 @@ footer {
 	display: flex;
 		flex: 1;
 	flex-direction: column;
-	min-width: 0;
+	min-inline-size: 0;
 	overflow-wrap: break-word;
 	padding-block-start: var(--space-double);
 
