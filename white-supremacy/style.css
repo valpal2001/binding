@@ -1,5 +1,7 @@
 :root {
 	--kraft: #ffffff;
+	--focus-color: var(--ink);
+	--focus-style: dashed;
 }
 
 .abstract {
@@ -12,9 +14,4 @@
 		padding-inline: var(--space-half);
 		rotate: var(--tilt);
 	}
-}
-
-:root {
-	--focus-color: var(--ink);
-	--focus-style: dashed;
 }

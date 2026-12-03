@@ -56,15 +56,21 @@
 	--focus-color: var(--kraft);
 	--focus-style: solid;
 	--card-hover: var(--kraft);
-	cursor: crosshair;
 }
 
 
 /*scrolling and link clicking behaviour*/
 html {
+	cursor: crosshair;
+
 	@media (prefers-reduced-motion: no-preference) {
 		scroll-behavior: smooth;
 	}
+}
+
+a,
+button {
+	cursor: pointer;
 }
 
 a {
