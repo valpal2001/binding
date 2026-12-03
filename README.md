@@ -22,6 +22,11 @@ Archivo Narrow is chosen for its no BS, tall, and straight to the point feel. Th
 
 Simple, accessible, universal colors are chosen for this motif. Ready-made documents often uses black ink on white paper, red stamps and yellow highlighters, all of which informed the palette for this project. Some texts are not meant to be read or that history has left out, get a ghosted (named the same way) look on paper by being lighter in color. The code should give users the ability to opt out of barely visible text if vision is a concern.
 
+<!-- Image and SVG -->
+For the PNG I chose the look of a Yìnzhāng, a seal used the same way stamps are used in postage. It is used in the landing page and the sticky side nav as an accent to showcase the only non-English narrative in this worldbuilding.
+
+For the SVG, not only is it a common shipping label--which aligns with the print media visual direction-- the arrows point upwards and downwards to showcase the opposite ways the world can go depending on what/who you believe in.
+
 <!-- Usage of AI and my take: -->
 "Coding is writing, and writing is thinking." is the first takeaway of this course, one I still hope to take with me. That being said, I would be lying if I said I did not use any LLM and chat assistance. All design and coding decisions are made by me, but any occassional confusions unable to be answered by peers has been referred to Claude with the agent file loaded.
 Week one: Here is my linked chat with Claude: https://claude.ai/share/c388c3ba-9320-4350-b220-d756539ce966
