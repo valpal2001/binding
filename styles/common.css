@@ -8,7 +8,6 @@
 	--ghost: #dcdcdc;
 	--highlight: #fff200;
 
-
 	/* Typefaces */
 	--display: 'Archivo Narrow', sans-serif;
 	--text: 'IBM Plex Mono', monospace;
@@ -38,7 +37,6 @@
 	--space-triple: calc(var(--space) * 3);
 	--bar: calc(var(--space-double) + var(--space-double) + var(--rule-thick)); /* Height of the top bar: arrow + (text+leading) + rule */
 
-
 	/* Details */
 	--tracking: 0.1em;
 	--rule-thin: 1px;
@@ -56,23 +54,15 @@
 
 
 /*scrolling and link clicking behaviour*/
-@media (prefers-reduced-motion: no-preference) {
-	html {
+html {
+	@media (prefers-reduced-motion: no-preference) {
 		scroll-behavior: smooth;
 	}
+}
 
-	a,
-	.card {
-		transition:
-			background-color var(--duration) ease,
-			color var(--duration) ease;
-	}
-
-	.arrow path,
-	.arrow line {
-		transition:
-			fill var(--duration) ease,
-			stroke var(--duration) ease;
+a {
+	@media (prefers-reduced-motion: no-preference) {
+		transition: color var(--duration) ease;
 	}
 }
 
@@ -94,7 +84,6 @@ body {
 .note main {
 	margin-block-start: var(--space-triple);
 }
-
 
 article {
 	margin-inline: auto;
@@ -229,6 +218,7 @@ header hgroup p {
 		vertical-align: middle;
 	}
 }
+
 
 /* Section nav */
 .table-of-contents {
@@ -713,6 +703,12 @@ footer {
 	overflow-wrap: break-word;
 	padding-block-start: var(--space-double);
 
+		@media (prefers-reduced-motion: no-preference) {
+		transition:
+			background-color var(--duration) ease,
+			color var(--duration) ease;
+	}
+
 
 > * {
 		padding-inline: var(--space);
@@ -808,6 +804,10 @@ footer {
 
 	path {
 		fill: var(--arrow);
+
+		@media (prefers-reduced-motion: no-preference) {
+			transition: fill var(--duration) ease;
+		}
 	}
 
 	line {
